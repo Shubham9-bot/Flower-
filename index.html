@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HAPPY BIRTHDAY JINISHA 💜</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #E9D7FF;
+            color: #4A3F5F;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .slide {
+            display: none;
+            width: 90%;
+            max-width: 600px;
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0px 0px 15px #c7b2ff;
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .btn-area {
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            background: #B497FF;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+            margin: 0 10px;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #a384ff;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 12px;
+            box-shadow: 0px 0px 10px #d8c7ff;
+            margin-top: 15px;
+        }
+
+        .secret-box {
+            margin-top: 20px;
+            padding: 12px;
+            background: #E9D7FF;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Slide 1 -->
+    <div class="slide" id="s1" style="display:block;">
+        <h1>💗 HAPPY BIRTHDAY JINISHA 💗</h1>
+        <p>Here's something lavender, soft, and handmade (kind of 😭 )</p>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide" id="s2">
+        <h2>For you ✨</h2>
+        <p>
+         Happy Birthday, Jinisha 🥳🎊 I hope today reminds you of how special you truly are. May your day be filled with genuine smiles, soft laughter, and moments that make your heart feel light. You have a way of bringing calm and positivity wherever you go, and that’s something rare and beautiful.
+As you step into this new year of your life, I wish you growth, happiness, and the courage to chase everything you dream of. May you find joy in the little things, strength in tough moments, and peace in knowing you’re doing your best. Never forget how much you’re appreciated and how much warmth you bring into the lives of people around you.
+May this year surprise you in the best ways, teach you meaningful lessons, and give you countless reasons to smile. Stay kind, stay true to yourself, and keep being the amazing person you are.
+Once again, Happy Birthday, Jinisha 🤍🌸
+Wishing you a beautiful day and an even more beautiful year ahead.
+        </p>
+    </div>
+
+    <!-- Slide 3 (Flower) -->
+    <div class="slide" id="s3">
+        <h2>💮A Little Handmade Gift for you </h2>
+         <img src="flower.png" alt="flower">
+        <p style="font-size:14px;"></p>
+    </div>
+
+    <!-- Buttons -->
+    <div class="btn-area">
+        <button onclick="prev()">Prev</button>
+        <button onclick="next()">Next</button>
+    </div>
+
+<script>
+    let current = 1;
+
+    function showSlide(n) {
+        document.querySelectorAll(".slide").forEach(s => s.style.display = "none");
+        document.getElementById("s" + n).style.display = "block";
+    }
+
+    function next() {
+        if (current < 5) current++;
+        showSlide(current);
+    }
+
+    function prev() {
+        if (current > 1) current--;
+        showSlide(current);
+    }
+</script>
+
+</body>
+</html>
